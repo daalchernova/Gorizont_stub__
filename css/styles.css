@@ -1,0 +1,90 @@
+@font-face {
+  font-family: "TT Fors Trial";
+  src: url("../fonts/TTForsTrial-DmBd.eot");
+  src: url("../fonts/TTForsTrial-DmBd.eot") format("embedded-opentype"), url("../fonts/TTForsTrial-DmBd.woff2") format("woff2"), url("../fonts/TTForsTrial-DmBd.woff") format("woff"), url("../fonts/TTForsTrial-DmBd.ttf") format("truetype"), url("../fonts/TTForsTrial-DmBd.svg") format("svg");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TT Neoris Trial";
+  src: url("../fonts/TTNeorisTrial-Md.eot");
+  src: url("../fonts/TTNeorisTrial-Md.eot") format("embedded-opentype"), url("../fonts/TTNeorisTrial-Md.woff2") format("woff2"), url("../fonts/TTNeorisTrial-Md.woff") format("woff"), url("../fonts/TTNeorisTrial-Md.ttf") format("truetype"), url("../fonts/TTNeorisTrial-Md.svg") format("svg");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TT Neoris Trial";
+  src: url("../fonts/TTNeorisTrial-Lt.eot");
+  src: url("../fonts/TTNeorisTrial-Lt.eot") format("embedded-opentype"), url("../fonts/TTNeorisTrial-Lt.woff2") format("woff2"), url("../fonts/TTNeorisTrial-Lt.woff") format("woff"), url("../fonts/TTNeorisTrial-Lt.ttf") format("truetype"), url("../fonts/TTNeorisTrial-Lt.svg") format("svg");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  --primary-color: #FFFCF8;
+  --secondary-color: #404F57;
+  --primary-font: "TT Fors Trial";
+  --secondary-font: "TT Neoris Trial";
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  background-color: var(--primary-color);
+  height: 900px;
+  display: flex;
+  justify-content: center;
+}
+.header__head {
+  display: flex;
+  background-color: var(--secondary-color);
+  border-radius: 10px;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 47px;
+  min-width: 1327px;
+  min-height: 81px;
+  padding-right: 74px;
+}
+.header__logo {
+  width: 183px;
+  padding-left: 60px;
+}
+.header__menu {
+  display: flex;
+}
+.header__menu ul {
+  display: flex;
+  list-style: none;
+}
+.header__menu ul li {
+  margin-left: 50px;
+}
+.header__menu ul li a {
+  color: var(--primary-color);
+  font-size: 17px;
+  text-decoration: none;
+  font-family: var(--secondary-font);
+  letter-spacing: 3px;
+}
+.header__text {
+  display: flex;
+  justify-content: left;
+  padding-top: 450px;
+}
+.header__title {
+  color: var(--secondary-color);
+  font-family: var(--primary-font);
+  font-size: 150px;
+  text-align: left;
+  line-height: 160px;
+}
+.header a:hover {
+  text-decoration: underline;
+}/*# sourceMappingURL=styles.css.map */
